@@ -84,6 +84,7 @@ function copy() {
       '!src/test-svgs/!(car-lite.svg)',
       '!src/imgs/maskable.svg',
       'src/*.json',
+      'public/**/*'  // 添加 public 目录下的所有文件
     ])
     .pipe(gulp.dest('build'));
 }
